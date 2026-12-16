@@ -1305,22 +1305,6 @@ st.sidebar.markdown(
 
 st.sidebar.divider()
 
-st.sidebar.markdown("### Tool Information")
-
-st.sidebar.markdown(
-    f"""
-    **Tool:** {APP_NAME}
-
-    **Tool ID:** 04
-
-    **Version:** {APP_VERSION}
-
-    **Category:** Genome Composition
-    """
-)
-
-st.sidebar.divider()
-
 st.sidebar.markdown("### Analysis Parameters")
 
 window_size = st.sidebar.number_input(
